@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: indian-exchanges-monitor
+    runtime: docker
+    plan: free
+    autoDeploy: true
+    envVars:
+      - key: ADMIN_PIN
+        sync: false
